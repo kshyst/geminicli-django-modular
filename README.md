@@ -23,11 +23,16 @@ This skill enforces a professional, modular architecture for Django applications
 
 ## Installation
 
+To install this as a Gemini CLI extension:
+
 ```bash
-gemini skills install django-modular.skill --scope workspace
+gemini extensions install https://github.com/kshyst/geminicli-django-modular
 ```
 
-After installation, reload the skills in your interactive session:
+Alternatively, if you have the repository cloned locally:
+
 ```bash
-/skills reload
+gemini extensions install .
 ```
+
+After installation, the `django-modular` skill will be available in your sessions.

@@ -1,0 +1,6 @@
+{
+  "name": "django-modular",
+  "version": "0.1.0",
+  "description": "Enforces modular Django app structure, file naming conventions, and best practices.",
+  "contextFileName": "SKILL.md"
+}

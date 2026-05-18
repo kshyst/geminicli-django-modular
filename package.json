@@ -1,0 +1,18 @@
+{
+  "name": "django-modular",
+  "version": "0.1.0",
+  "description": "Enforces modular Django app structure, file naming conventions, and best practices.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kshyst/geminicli-django-modular.git"
+  },
+  "keywords": [
+    "gemini-cli-extension",
+    "django",
+    "modular",
+    "python"
+  ],
+  "author": "kshyst",
+  "license": "MIT"
+}
